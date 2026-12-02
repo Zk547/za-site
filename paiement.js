@@ -58,3 +58,16 @@ checkoutForm.addEventListener("submit", function(event) {
       plan + " est sélectionné. Configurez son lien Stripe pour activer le paiement réel.";
   }
 });
+
+// Animation du récapitulatif
+const summaryCard = document.querySelector(".summary-card");
+
+planSelect.addEventListener("change", () => {
+  summaryCard.animate(
+    [
+      { opacity: 0.6, transform: "translateY(5px)" },
+      { opacity: 1, transform: "translateY(0)" }
+    ],
+    { duration: 300, easing: "ease-out" }
+  );
+});
