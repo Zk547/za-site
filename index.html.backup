@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Z&amp;A accompagne les entreprises dans leurs projets informatiques, numériques et de cybersécurité.">
+  <meta name="theme-color" content="#2b1d16">
+  <title>Z&amp;A — Solutions informatiques</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<div class="announce"><p>Audit informatique offert pour toute première demande · <a href="contact.html">J’en profite ↗</a></p></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" aria-label="Z&amp;A, accueil"><span class="logo-mark">Z</span><span>Z&amp;A<span class="logo-dot">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+    <nav class="nav" id="navigation" aria-label="Navigation principale">
+      <a class="active" aria-current="page" href="index.html">Accueil</a>
+      <a href="about.html">À propos</a><a href="index.html#tarifs">Tarifs</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-cta" href="contact.html">Parlons de votre projet <span aria-hidden="true">↗</span></a>
+    <a href="paiement.html">Paiement</a>
+</nav>
+  </div>
+</header>
+<main id="contenu">
+  <section class="hero">
+    <div class="hero-content reveal">
+      <p class="eyebrow"><span class="eyebrow-line"></span> VOTRE PARTENAIRE NUMÉRIQUE</p>
+      <h1>La technologie au service de <span>vos ambitions.</span></h1>
+      <p class="hero-text">Nous aidons les entreprises à travailler plus simplement, plus efficacement et en toute confiance grâce à des solutions informatiques adaptées.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="contact.html">Parlons de votre projet <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="about.html">Découvrir Z&amp;A <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-proof"><span class="proof-mark">✓</span> Des solutions claires, pensées pour vos besoins</div>
+    </div>
+    <div class="hero-visual reveal">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85" alt="Espace de travail moderne avec ordinateurs et bureaux" fetchpriority="high">
+      <div class="visual-shade"></div>
+      <div class="floating-card"><span class="floating-icon">✦</span><div><strong>Le numérique, simplement.</strong><small>Conseil · Web · Sécurité</small></div></div>
+      <div class="visual-index">01 <span>/ 03</span></div>
+    </div>
+  </section>
+  <section class="stats" aria-label="Z&amp;A en chiffres">
+    <div class="stat reveal"><strong data-count="150" data-suffix="+">150+</strong><span>projets livrés</span></div>
+    <div class="stat reveal"><strong data-count="98" data-suffix=" %">98 %</strong><span>clients satisfaits</span></div>
+    <div class="stat reveal"><strong>24/7</strong><span>surveillance sécurité</span></div>
+    <div class="stat reveal"><strong data-count="10" data-suffix=" ans">10 ans</strong><span>d’expérience</span></div>
+  </section>
+  <section class="section services">
+    <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> CE QUE NOUS FAISONS</p><h2>Des solutions pensées pour <span>vous.</span></h2></div><p>Du conseil à la mise en place, nous vous accompagnons à chaque étape.</p></div>
+    <div class="service-grid">
+      <article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Circuit électronique en gros plan" loading="lazy"></div><div class="service-top"><span class="service-icon">⌘</span><span class="card-number">01</span></div><h3>Conseil informatique</h3><p>Des recommandations claires pour choisir les outils et les solutions adaptés à vos besoins.</p><a href="contact.html" class="card-link" aria-label="En savoir plus sur le conseil informatique">En savoir plus <span aria-hidden="true">↗</span></a></article>
+      <article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="Code affiché sur un écran" loading="lazy"></div><div class="service-top"><span class="service-icon">▣</span><span class="card-number">02</span></div><h3>Développement web</h3><p>Des sites web modernes, rapides et accessibles pour renforcer votre présence en ligne.</p><a href="contact.html" class="card-link" aria-label="En savoir plus sur le développement web">En savoir plus <span aria-hidden="true">↗</span></a></article>
+      <article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Cadenas numérique symbolisant la cybersécurité" loading="lazy"></div><div class="service-top"><span class="service-icon">◇</span><span class="card-number">03</span></div><h3>Cybersécurité</h3><p>De bonnes pratiques et un accompagnement pour mieux protéger vos données et vos activités.</p><a href="contact.html" class="card-link" aria-label="En savoir plus sur la cybersécurité">En savoir plus <span aria-hidden="true">↗</span></a></article>
+    </div>
+  </section>
+  <section class="section showcase">
+    <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> RÉALISATIONS</p><h2>Des projets qui <span>parlent d’eux-mêmes.</span></h2></div><p>Exemples fictifs à remplacer par vos vrais projets.</p></div>
+    <div class="showcase-grid">
+      <a class="tile tile-big reveal" href="contact.html"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Tableau de bord analytique sur ordinateur portable" loading="lazy"><div class="tile-text"><small>Développement web</small><h3>Plateforme de suivi pour une PME</h3></div></a>
+      <a class="tile reveal" href="contact.html"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Salle de serveurs éclairée en bleu" loading="lazy"><div class="tile-text"><small>Infrastructure</small><h3>Migration vers le cloud</h3></div></a>
+      <a class="tile reveal" href="contact.html"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="Écran de connexion sécurisé" loading="lazy"><div class="tile-text"><small>Cybersécurité</small><h3>Protection des accès</h3></div></a>
+    </div>
+  </section>
+  <section class="section reviews">
+    <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> AVIS CLIENTS</p><h2>Ils nous font <span>confiance.</span></h2></div><div class="rating-sum"><strong>4,9</strong><div><span class="stars" aria-label="Note de 4,9 sur 5">★★★★★</span><small>basé sur 120 avis (exemple)</small></div></div></div>
+    <!-- AVIS FICTIFS : à remplacer par de vrais témoignages avant la mise en ligne -->
+    <div class="review-grid">
+      <figure class="review reveal"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« Une équipe très réactive. Notre site a été livré en trois semaines, et tout est resté simple à gérer. »</blockquote><figcaption><span class="avatar">CL</span><div><strong>Claire L.</strong><small>Gérante, Atelier Lumière</small></div></figcaption></figure>
+      <figure class="review reveal"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« Ils ont sécurisé notre réseau sans jargon ni stress. On se sent enfin protégés. »</blockquote><figcaption><span class="avatar">MB</span><div><strong>Marc B.</strong><small>Directeur, Bernard Logistique</small></div></figcaption></figure>
+      <figure class="review reveal"><span class="stars" aria-label="4 étoiles sur 5">★★★★☆</span><blockquote>« Des conseils clairs et honnêtes. On a économisé sur nos outils tout en gagnant en efficacité. »</blockquote><figcaption><span class="avatar">SN</span><div><strong>Sofia N.</strong><small>Responsable, Cabinet Nouri</small></div></figcaption></figure>
+      <figure class="review reveal"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« Le passage au cloud s’est fait sans aucune interruption. Je recommande les yeux fermés. »</blockquote><figcaption><span class="avatar">TD</span><div><strong>Thomas D.</strong><small>Gérant, Dupuis Menuiserie</small></div></figcaption></figure>
+      <figure class="review reveal"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« Enfin un prestataire qui explique clairement ce qu’il fait. Le suivi est irréprochable. »</blockquote><figcaption><span class="avatar">IR</span><div><strong>Inès R.</strong><small>Fondatrice, Studio Réa</small></div></figcaption></figure>
+      <figure class="review reveal"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« Notre nouveau site a doublé nos demandes de devis en deux mois. Résultat bluffant. »</blockquote><figcaption><span class="avatar">JP</span><div><strong>Julien P.</strong><small>Directeur, Petit &amp; Fils Immobilier</small></div></figcaption></figure>
+    </div>
+    <p class="small-note review-note">Avis fictifs présentés à titre d’exemple.</p>
+  </section>
+  <section class="section pricing" id="tarifs">
+    <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> TARIFS</p><h2>Des formules <span>claires et sans surprise.</span></h2></div>
+      <div class="billing-toggle" role="group" aria-label="Période de facturation"><button type="button" class="is-active" data-billing="month" aria-pressed="true">Mensuel</button><button type="button" data-billing="year" aria-pressed="false">Annuel <small>−20 %</small></button></div></div>
+    <div class="pricing-grid">
+      <article class="plan reveal"><h3>Essentiel</h3><p>Pour démarrer sereinement.</p>
+        <div class="price" data-month="49" data-year="39"><span class="amount">49</span> €<span class="per">/mois</span></div>
+        <ul><li>Maintenance de votre site</li><li>Sauvegardes automatiques</li><li>Support par e-mail</li></ul>
+        <a class="button plan-outline plan-btn" data-plan="Essentiel" href="paiement.html?plan=Essentiel"><span class="label">Choisir ce pack</span> <span aria-hidden="true">↗</span></a></article>
+      <article class="plan featured reveal"><span class="plan-badge">Le plus choisi</span><h3>Pro</h3><p>Pour les entreprises qui grandissent.</p>
+        <div class="price" data-month="99" data-year="79"><span class="amount">99</span> €<span class="per">/mois</span></div>
+        <ul><li>Tout l’Essentiel</li><li>Surveillance sécurité 24/7</li><li>1 h de conseil par mois</li><li>Support prioritaire</li></ul>
+        <a class="button primary plan-btn" data-plan="Pro" href="paiement.html?plan=Pro"><span class="label">Choisir ce pack</span> <span aria-hidden="true">↗</span></a></article>
+      <article class="plan reveal"><h3>Premium</h3><p>L’accompagnement complet.</p>
+        <div class="price" data-month="199" data-year="159"><span class="amount">199</span> €<span class="per">/mois</span></div>
+        <ul><li>Tout le pack Pro</li><li>Interlocuteur dédié</li><li>Évolutions du site incluses</li><li>Rapport mensuel détaillé</li></ul>
+        <a class="button plan-outline plan-btn" data-plan="Premium" href="paiement.html?plan=Premium"><span class="label">Choisir ce pack</span> <span aria-hidden="true">↗</span></a></article>
+    </div>
+    <p class="small-note review-note">Tarifs d’exemple à adapter à votre activité.</p>
+  </section>
+  <section class="section faq">
+    <div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> QUESTIONS FRÉQUENTES</p><h2>Vous vous demandez <span>peut-être…</span></h2></div></div>
+    <div class="faq-list reveal">
+      <details><summary>Combien de temps pour créer un site web ?</summary><p>Comptez en général 2 à 6 semaines selon la taille du projet.</p></details>
+      <details><summary>Proposez-vous un suivi après la livraison ?</summary><p>Oui, avec des formules de maintenance et d’assistance adaptées.</p></details>
+      <details><summary>Comment se déroule un premier échange ?</summary><p>Un appel gratuit pour comprendre votre besoin, puis une proposition claire.</p></details>
+    </div>
+  </section>
+  <section class="image-band">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=85" alt="Personne travaillant sur un ordinateur portable" loading="lazy">
+    <div class="image-band-overlay"></div><div class="image-band-content reveal"><p class="eyebrow">UNE APPROCHE HUMAINE</p><h2>La bonne technologie est celle qui vous simplifie la vie.</h2><a class="text-link light-link" href="about.html">En savoir plus sur notre approche <span aria-hidden="true">→</span></a></div>
+  </section>
+  <section class="cta-band reveal"><div><p class="eyebrow">UN PROJET EN TÊTE ?</p><h2>Faisons avancer vos idées.</h2></div><a class="button light" href="contact.html">Nous contacter <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer class="footer"><div class="footer-main"><a class="logo footer-logo" href="index.html"><span class="logo-mark">Z</span><span>Z&amp;A<span class="logo-dot">.</span></span></a><p>Des solutions numériques qui font la différence.</p><nav aria-label="Navigation de pied de page"><a href="index.html">Accueil</a><a href="about.html">À propos</a><a href="index.html#tarifs">Tarifs</a><a href="contact.html">Contact</a></nav></div><div class="footer-bottom"><span>© <span class="year"></span> Z&amp;A. Tous droits réservés.</span><a href="#contenu">Retour en haut ↑</a></div></footer>
+</body>
+</html>

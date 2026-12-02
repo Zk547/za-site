@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Finalisez votre commande auprès de Z&A.">
+  <title>Paiement — Z&A</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="paiement.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html">
+    <span class="logo-mark">Z</span>
+    <span>Z&amp;A</span>
+  </a>
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="index.html">Accueil</a>
+    <a href="about.html">À propos</a>
+    <a href="index.html#tarifs">Tarifs</a>
+    <a href="contact.html">Contact</a>
+    <a class="active" href="paiement.html">Paiement</a>
+  </nav>
+</header>
+
+<main class="payment-main">
+  <div class="payment-heading">
+    <p class="payment-eyebrow">ESPACE CLIENT Z&amp;A</p>
+    <h1>Finalisez votre <span>commande.</span></h1>
+    <p>Choisissez votre formule et retrouvez le récapitulatif de votre achat.</p>
+  </div>
+
+  
+<div class="checkout-steps">
+  <div class="checkout-step active"><span>1</span> Formule</div>
+  <div class="checkout-step"><span>2</span> Informations</div>
+  <div class="checkout-step"><span>3</span> Paiement</div>
+</div>
+<div class="checkout-layout">
+    <section class="checkout-card">
+      <h2>1. Votre formule</h2>
+
+      <label for="plan">Sélectionnez votre pack</label>
+      <select id="plan">
+        <option value="Essentiel">Pack Essentiel — 49 €/mois</option>
+        <option value="Pro">Pack Pro — 99 €/mois</option>
+        <option value="Premium">Pack Premium — 199 €/mois</option>
+      </select>
+
+      <div class="checkout-divider"></div>
+
+      <h2>2. Vos informations</h2>
+      <form id="checkout-form">
+        <label for="customer-name">Nom et prénom</label>
+        <input id="customer-name" type="text" placeholder="Votre nom" required>
+
+        <label for="customer-email">Adresse e-mail</label>
+        <input id="customer-email" type="email" placeholder="vous@exemple.fr" required>
+
+        <label class="consent">
+          <input type="checkbox" id="terms" required>
+          <span>Je confirme avoir vérifié ma formule et son tarif.</span>
+        </label>
+
+        <button class="checkout-button" type="submit">
+          Continuer vers le paiement sécurisé ↗
+        </button>
+        <p id="checkout-message" role="status" aria-live="polite"></p>
+      </form>
+
+      <p class="secure-note">Les paiements réels sont traités par Stripe. Aucune donnée bancaire n'est saisie sur ce site.</p>
+    </section>
+
+    <aside class="summary-card">
+      <p class="payment-eyebrow">VOTRE COMMANDE</p>
+      <h2>Récapitulatif</h2>
+      <div class="summary-line">
+        <span>Formule</span>
+        <strong id="summary-plan">Essentiel</strong>
+      </div>
+      <div class="summary-line">
+        <span>Facturation</span>
+        <strong>Mensuelle</strong>
+      </div>
+      <div class="checkout-divider"></div>
+      <div class="summary-total">
+        <span>Total</span>
+        <strong id="summary-price">49 € / mois</strong>
+      </div>
+      <p class="summary-info">Tarifs de démonstration à confirmer avant toute vente réelle.</p>
+      <a href="index.html#tarifs" class="back-link">← Retour aux tarifs</a>
+    </aside>
+  </div>
+<div class="payment-assurances">
+  <div class="assurance">
+    <strong>🔒 Paiement sécurisé</strong>
+    Traitement par Stripe si configuré
+  </div>
+  <div class="assurance">
+    <strong>✉️ Assistance client</strong>
+    zkv1488@gmail.com
+  </div>
+  <div class="assurance">
+    <strong>✓ Transparence</strong>
+    Récapitulatif avant paiement
+  </div>
+</div>
+
+</main>
+
+<footer class="payment-footer">
+  <p>© 2026 Z&amp;A — Solutions informatiques</p>
+  <a href="contact.html">Une question ? Contactez-nous</a>
+</footer>
+
+<script src="paiement.js"></script>
+</body>
+</html>

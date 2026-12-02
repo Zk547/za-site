@@ -71,3 +71,36 @@ planSelect.addEventListener("change", () => {
     { duration: 300, easing: "ease-out" }
   );
 });
+
+
+// Sélection automatique de l'abonnement depuis la section Tarifs
+document.addEventListener("DOMContentLoaded", () => {
+  const params = new URLSearchParams(window.location.search);
+  const requestedPlan = params.get("plan");
+
+  if (!requestedPlan) return;
+
+  const select = document.querySelector(
+    "#plan, #planSelect, select[name='plan'], select"
+  );
+
+  if (!select) return;
+
+  const normalize = value =>
+    value.normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z]/g, "");
+
+  const wanted = normalize(requestedPlan);
+
+  const option = Array.from(select.options).find(opt =>
+    normalize(opt.value) === wanted ||
+    normalize(opt.textContent).includes(wanted)
+  );
+
+  if (option) {
+    select.value = option.value;
+    select.dispatchEvent(new Event("change", { bubbles: true }));
+  }
+});

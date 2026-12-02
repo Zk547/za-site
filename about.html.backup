@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez Z&amp;A, entreprise de services informatiques."><meta name="theme-color" content="#2b1d16">
+  <title>À propos — Z&amp;A</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header"><div class="header-inner"><a class="logo" href="index.html" aria-label="Z&amp;A, accueil"><span class="logo-mark">Z</span><span>Z&amp;A<span class="logo-dot">.</span></span></a><button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button><nav class="nav" id="navigation" aria-label="Navigation principale"><a href="index.html">Accueil</a><a class="active" aria-current="page" href="about.html">À propos</a><a href="index.html#tarifs">Tarifs</a><a href="contact.html">Contact</a><a class="nav-cta" href="contact.html">Parlons de votre projet <span aria-hidden="true">↗</span></a><a href="paiement.html">Paiement</a>
+</nav></div></header>
+<main id="contenu">
+  <section class="page-hero"><p class="eyebrow"><span class="eyebrow-line"></span> QUI SOMMES-NOUS ?</p><h1>Le numérique, <span>en toute simplicité.</span></h1><p>Une équipe à l'écoute, des idées concrètes et la technologie comme moteur de vos projets.</p><div class="page-hero-shape" aria-hidden="true">Z<span>.</span></div></section>
+  <section class="section about-layout">
+    <div class="about-art reveal"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85" alt="Équipe réunie autour d'une table pour échanger sur un projet" loading="lazy"><div class="about-note">La technologie<br>avec du sens.</div></div>
+    <div class="about-copy reveal"><p class="eyebrow"><span class="eyebrow-line"></span> NOTRE APPROCHE</p><h2>Comprendre avant de <span>connecter.</span></h2><p>Chez Z&amp;A, nous sommes convaincus que l'informatique doit avant tout répondre à des besoins réels. Nous prenons le temps de comprendre votre activité afin de proposer des solutions utiles, évolutives et faciles à prendre en main.</p><p>Notre objectif : vous permettre de vous concentrer sur votre métier, pendant que vos outils numériques travaillent pour vous.</p><a class="button primary" href="contact.html">Échanger avec notre équipe <span aria-hidden="true">↗</span></a></div>
+  </section>
+  <section class="section values-section"><div class="section-heading reveal"><div><p class="eyebrow"><span class="eyebrow-line"></span> NOS ENGAGEMENTS</p><h2>Nos valeurs au quotidien.</h2></div><p>Une relation de confiance se construit avec des engagements simples et concrets.</p></div><div class="value-grid"><article class="reveal"><span>01</span><h3>Proximité</h3><p>Un dialogue simple et un accompagnement attentif.</p></article><article class="reveal"><span>02</span><h3>Fiabilité</h3><p>Des solutions pensées pour durer et évoluer.</p></article><article class="reveal"><span>03</span><h3>Clarté</h3><p>Des explications compréhensibles, sans jargon inutile.</p></article></div></section>
+</main>
+<footer class="footer"><div class="footer-main"><a class="logo footer-logo" href="index.html"><span class="logo-mark">Z</span><span>Z&amp;A<span class="logo-dot">.</span></span></a><p>Des solutions numériques qui font la différence.</p><nav aria-label="Navigation de pied de page"><a href="index.html">Accueil</a><a href="about.html">À propos</a><a href="index.html#tarifs">Tarifs</a><a href="contact.html">Contact</a></nav></div><div class="footer-bottom"><span>© <span class="year"></span> Z&amp;A. Tous droits réservés.</span><a href="#contenu">Retour en haut ↑</a></div></footer>
+</body></html>
